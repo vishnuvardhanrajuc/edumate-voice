@@ -104,7 +104,7 @@ The diagrams use labelled native inputs and a localized text summary. Browser ke
 - Some alternate questions apply the same concepts in a new setting and can share model-answer wording. The Passport treats a correct answer following a reveal as assisted practice. Arithmetic evaluation covers the authored exercises and common answer forms.
 - Headless Chrome reached DevTools and timed out on `Runtime.evaluate`. Rendered desktop, tablet, and mobile reviews, screen reader checks, physical microphone capture, and audible playback remain open.
 - Docker Compose and its health command were reviewed. The container build, runtime and shutdown could not be executed here because the Docker CLI was unavailable.
-- [PITCH_DECK.pdf](PITCH_DECK.pdf) has seven pages. The proposed two-class pilot uses 60 learner seats as a planning estimate. Public GitHub and YouTube links still require publication. Confirm the participant deadline, AI-assisted coding eligibility, code provenance, and any Wispr Flow requirements in the organizer portal.
+- [PITCH_DECK.pdf](https://github.com/vishnuvardhanrajuc/edumate-voice/blob/0042f353875021d855299243186c4197cc917122/PITCH_DECK.pdf) has seven pages. The proposed two-class pilot uses 60 learner seats as a planning estimate. Public GitHub and YouTube links still require publication. Confirm the participant deadline, AI-assisted coding eligibility, code provenance, and any Wispr Flow requirements in the organizer portal.
 
 ## Manual validation before recording
 

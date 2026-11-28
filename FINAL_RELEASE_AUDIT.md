@@ -20,7 +20,7 @@
 | Voice | The owner reports physical audio and answer-reveal recovery verified. Injected events in the container-served Chromium app separately covered transcript review, denial, playback/capture interlock, controls, hands-free recovery and post-completion practice. |
 | Serving and deployment | Node 26.13.0 on Windows verified local startup and serving. Docker Desktop and Compose served the frozen build on port 8080 with a healthy container and zero application secrets. |
 
-**Automated evidence.** `npm.cmd test` passed all 116 tests. The real-browser harness reported zero unexpected page or asset errors. The updated [pitch deck](PITCH_DECK.pdf) contains three screenshots from the release build and seven pages with selectable text. No live service or submission was published. The [owner checklist](SUBMISSION_CHECKLIST.md) records the remaining device, repository, hosting and organizer gates.
+**Automated evidence.** `npm.cmd test` passed all 116 tests. The real-browser harness reported zero unexpected page or asset errors. The updated [pitch deck](https://github.com/vishnuvardhanrajuc/edumate-voice/blob/0042f353875021d855299243186c4197cc917122/PITCH_DECK.pdf) contains three screenshots from the release build and seven pages with selectable text. No live service or submission was published. The [owner checklist](SUBMISSION_CHECKLIST.md) records the remaining device, repository, hosting and organizer gates.
 
 ## Docker deployment · 28 November 2026 IST
 

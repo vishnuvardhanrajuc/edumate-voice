@@ -77,7 +77,7 @@
 - Verify local startup from a fresh checkout with no npm install and no keys. Run `npm.cmd test`.
 - On a machine with Docker Compose, run `docker compose config` and `docker compose up --build --wait`. Check `docker compose ps` and the mapped `/healthz` endpoint. Run the same lesson and assets in the browser, then run `docker compose down`.
 - Review the repository for credentials and machine-specific configuration. Confirm the Compose file is at the repository root and the original code meets the submission threshold.
-- Record and publish a public or unlisted YouTube walkthrough under three minutes after the live journey passes. Review the [PDF pitch deck](PITCH_DECK.pdf) and include the current browser coverage in the submission.
+- Record and publish a public or unlisted YouTube walkthrough under three minutes after the live journey passes. Review the [PDF pitch deck](EDUMATE_VOICE_FINAL_PITCH.pdf) and include the current browser coverage in the submission.
 - Confirm the official Round 2 deadline, eligibility, AI-assisted coding policy, and any requirement to use Wispr Flow. Publish the public GitHub repository with owner approval and verify the repository and demo links.
 
 **Release gates** · Verified live voice demo, passing typed fallback, confirmed Docker startup, accurate README, approved public repository, and submitted entry.

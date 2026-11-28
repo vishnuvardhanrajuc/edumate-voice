@@ -161,4 +161,4 @@ node scripts/browser-release.mjs
 
 The Node suite covers all 15 lessons in three languages, 135 localized model answers, assessment edge cases, simulated speech recovery, Passport calculations and local HTTP behavior. The browser runner opens a disposable Chrome profile. It exercises independent typed answers and a separate set of misconception-to-reassessment journeys across all 15 topics, checks responsive layout, and reruns the judging journey with injected speech events. Set `EDUMATE_BROWSER` if Chrome or Edge is installed in a different location. The [release audit](FINAL_RELEASE_AUDIT.md) records the prior release checks. Use the [manual checklist](MANUAL_TEST_CHECKLIST.md) for actual microphone, playback and Docker tests.
 
-The [pitch deck](PITCH_DECK.pdf), [demo script](DEMO_SCRIPT.md) and [submission checklist](SUBMISSION_CHECKLIST.md) are ready for owner review.
+The [pitch deck](EDUMATE_VOICE_FINAL_PITCH.pdf), [demo script](DEMO_SCRIPT.md) and [submission checklist](SUBMISSION_CHECKLIST.md) are ready for owner review.
