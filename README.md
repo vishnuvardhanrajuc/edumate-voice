@@ -20,6 +20,8 @@ The deterministic engine checks selected concepts in 15 Class 9 and 10 science a
 
 The app has no npm dependencies and does not require an install step, API keys, or a paid account. If PowerShell blocks `npm.ps1`, keep using `npm.cmd` or run `node server.js`. If port 8080 is already in use, run `$env:PORT = '8081'` in the same PowerShell terminal, start the server again, and open [http://localhost:8081](http://localhost:8081).
 
+Both startup methods work without a `.env` file. For direct Node startup, set `HOST` or `PORT` in the shell to override `127.0.0.1:8080`. Docker Compose accepts `EDUMATE_PORT` from the shell or a project `.env` file. See the optional settings in [`.env.example`](.env.example).
+
 The server serves one build per process. Restart it after editing source files. Compare the code in the app footer with the `build` value in `Invoke-RestMethod http://localhost:8080/healthz` (or use 8081 for your alternate instance). Progress belongs to each browser origin, including its port. Starting on 8081 leaves 8080 progress in place.
 
 ## Start with Docker Compose
