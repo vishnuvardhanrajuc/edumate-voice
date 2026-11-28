@@ -1,0 +1,105 @@
+# newtons-first-law
+pass | Its velocity stays fixed, until a net push bends its path.
+pass | गेंद समान वेग से चलती रहेगी, पर असंतुलित बल उसकी दिशा बदल सकता है।
+conflict | The ball carries on without speeding up; it also picks up speed without any push. A net force can make it turn.
+conflict | An external push changes its velocity, and balanced forces alone change the velocity too. The ball initially keeps rolling.
+partial>conflict | It continues rolling with the same velocity. | It slows to a stop all on its own, and an outside push can turn it.
+clarify | Something about the way it will go, I suppose?
+# newtons-second-law
+pass | At fixed force it will gain speed at half the old rate, because the same force is divided by twice the mass.
+pass | Net force ko mass se divide karte hain, isliye acceleration half ho jaata hai.
+conflict | The acceleration is halved and yet remains just as large as before; a = F/m.
+conflict | Acceleration is less. Acceleration equals force divided by mass, and acceleration equals mass divided by force too.
+partial>conflict | The acceleration is half the old one. | Acceleration actually stays exactly the same. Use F divided by m.
+clarify | Does it change by some amount maybe?
+# newtons-third-law
+pass | A left-pointing push and a right-pointing push of the same strength.
+pass | दोनों बल बराबर हैं और विपरीत दिशाओं में हैं।
+conflict | Equal strength in opposite directions. The forces are of unequal strength as well.
+conflict | Each force points opposite the other, and both point toward the same wall. Their magnitudes are equal.
+partial>conflict | The two pushes are equal. | They push in opposite directions, though one push is stronger than the other.
+clarify | Depends which skater you mean?
+# gravitation
+pass | They fall toward Earth's centre, with identical acceleration.
+pass | Dono neeche jaate hain aur dono ka acceleration ek jaisa hai.
+conflict | Identical downward acceleration, but the heavy ball gains more speed per second.
+conflict | They accelerate equally toward the ground and also straight up.
+partial>conflict | Both accelerate downward. | They actually accelerate straight upward at the same rate.
+clarify | They both do that thing after you let go?
+# ohms-law
+pass | The amperage doubles, while the resistance remains fixed.
+pass | धारा दोगुनी होगी और प्रतिरोध स्थिर रहेगा।
+conflict | Twice the current at fixed resistance. The same current also keeps flowing.
+conflict | Current grows to twice its value. Resistance doesn't change, yet the resistance decreases.
+partial>conflict | Twice the current. | The current actually drops to half. Keep the resistance fixed.
+clarify | I know the volts change but I'm stuck on the rest.
+# acids-bases-ph
+pass | An acidic sample, since its pH is less than that of neutral water.
+pass | pH 4 acid ke side hai, saat se kam hai.
+conflict | It's an acid with pH lower than seven, but it is alkaline too.
+conflict | It is acidic and pH 4 is below neutral; its pH is also greater than the neutral reading.
+partial>conflict | It is acidic. | Below seven, but the curd is actually basic.
+clarify | The scale has a middle, right?
+# chemical-reactions
+pass | Carbon dioxide escapes as bubbles. The reaction forms a different substance.
+pass | गैस निकलने से बुलबुले दिखते हैं और नया पदार्थ बनता है।
+conflict | The fizz shows gas being released and a new substance forms, yet nothing new is formed at all.
+conflict | The reaction forms a different substance, and gas comes out. It also releases no gas.
+partial>conflict | Carbon dioxide. | Gas is not forming. A new substance is formed.
+clarify | The colour or the change or something?
+# atomic-structure
+pass | Eight electrons. Changing the proton count would make it a different element.
+pass | Aath electrons aur proton count se element pata chalega.
+conflict | The atom has eight electrons and it also has a total of twelve electrons. Its proton count identifies it.
+conflict | It has eight electrons. The element depends on the proton count and also gets a different identity if only the neutron count changes.
+partial>conflict | Eight electrons. | Actually the atom contains no electrons; proton number gives the element.
+clarify | Do I just look at what it's made of?
+# photosynthesis
+pass | The leaf takes up water and carbon dioxide and uses them to build sugars.
+pass | पत्ती पानी और कार्बन डाइऑक्साइड की मदद से ग्लूकोज़ बनाती है।
+conflict | It uses carbon dioxide with water to make sugar, though glucose is not made at all.
+conflict | CO2 and water are the raw materials and sugar comes out. Water isn't used in this process.
+partial>conflict | Carbon dioxide. | It doesn't take up carbon dioxide; water goes in and glucose is formed.
+clarify | I can't remember the ingredients yet.
+# human-respiration
+pass | It takes oxygen and the blood's glucose and gets ATP from them.
+pass | Oxygen se glucose todte hain aur cell ko energy milti hai.
+conflict | The cell uses oxygen and glucose for energy, though oxygen isn't used in the process.
+conflict | Glucose and oxygen yield ATP. No usable energy is released either.
+partial>conflict | Glucose and oxygen go in. | Oxygen is released as a waste product, and the cell gets ATP.
+clarify | I think it might be about the blood?
+# cell-structure
+pass | The nucleus holds the chromosomes. The cell boundary lets selected substances pass and keeps others out.
+pass | केंद्रक में डीएनए रहता है और झिल्ली पदार्थों का आना-जाना नियंत्रित करती है।
+conflict | The nucleus contains DNA, yet there is no genetic material inside the nucleus. The membrane is selective.
+conflict | It has DNA in its nucleus. The membrane controls exchange but permits every substance to cross freely.
+partial>conflict | Chromosomes are stored in the nucleus. | Actually the nucleus contains no DNA, and the membrane regulates what goes in and out.
+clarify | That's one of the structures in the cell, I guess?
+# heredity
+pass | A Tt plant is tall and could transmit the little t to a seed.
+pass | पौधा लंबा होगा और अप्रभावी एलील संतान को दे सकता है।
+conflict | The plant grows tall, but it is short too. It can pass the recessive allele on.
+conflict | It is tall and a seed can inherit the recessive allele, but the recessive allele is never passed to any seed.
+partial>conflict | The plant looks tall. | It appears short, and it can pass on the recessive allele.
+clarify | Would it be something to do with the little letter?
+# linear-equations
+pass | x is 5. Take 3 away from each side.
+pass | x equals 5, dono sides se teen subtract karo.
+conflict | x is 5 and x is also 8. Subtract 3 from both sides.
+conflict | Subtract three from both sides to get x equal to 5, and add three to both sides to undo the addition.
+partial>conflict | x equals 5. | Actually x equals 7. Subtract three from both sides.
+clarify | Should it go over somehow?
+# quadratic-equations
+pass | Either x equals 3 or x equals 2.
+pass | x के दोनों मान 2 और 3 हैं।
+conflict | The roots are 3 and 2, but 2 cannot be a solution.
+conflict | x can be 2 or 3. Neither 2 nor 3 gives zero.
+partial>conflict | x can be 3. | Three is not a root, but 2 is a root.
+clarify | Which is the one that does that?
+# pythagorean-theorem
+pass | Five metres. The squared lengths are 9 and 16, and their sum is 25.
+pass | पाँच मीटर, दोनों छोटी भुजाओं के वर्गों का योग 25 है।
+conflict | The diagonal is five metres and the diagonal is also seven metres. Add the squares.
+conflict | The hypotenuse is 5 m. Add the squares, and also just add the legs without squaring.
+partial>conflict | The length is 5 metres. | Actually the length is 7 metres; add the squares of the legs.
+clarify | I can see the triangle, but the diagonal I'm not sure.

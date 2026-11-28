@@ -1,0 +1,8 @@
+# The server build ID hashes these files byte for byte.
+/.gitattributes text eol=lf
+/server.js text eol=lf
+/public/index.html text eol=lf
+/public/styles.css text eol=lf
+/public/js/*.js text eol=lf
+# Preserve the frozen release's mixed line endings in this module.
+/public/js/topics.js -text !eol whitespace=cr-at-eol

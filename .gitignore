@@ -1,0 +1,15 @@
+node_modules/
+coverage/
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
+/.agents/
+/.aws/
+/.codex/
+/.vscode/
+/.phase*-visual-*/
+/.phase*-preview.png
+*.pem
+*.key

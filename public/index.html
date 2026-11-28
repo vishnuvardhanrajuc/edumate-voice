@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f4ed">
+    <meta name="description" content="EduMate Voice is a Hindi-first study tutor for Classes 9 and 10.">
+    <title>EduMate Voice · Home</title>
+    <link rel="stylesheet" href="/styles.css">
+    <script type="module" src="/js/app.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content" id="skip-to-content" data-ui="skip">Skip to content</a>
+    <div class="workspace" data-activity="ready">
+      <header class="topbar">
+        <a class="brand" href="#home" id="brand-home" data-ui-label="brand" aria-label="EduMate Voice home">
+          <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+          <span>EduMate<span class="brand-voice"> Voice</span></span>
+        </a>
+        <nav class="site-nav" data-ui-label="navigation" aria-label="Primary navigation">
+          <a href="#home" id="nav-home" aria-current="page" data-ui="home">Home</a>
+          <a href="#tutor" id="nav-tutor" data-ui="tutor">Voice Tutor</a>
+          <a href="#explore" id="nav-explore" data-ui="explore">Explore Topics</a>
+          <a href="#passport" id="nav-passport" data-ui="passport">Learning Passport</a>
+        </nav>
+        <button type="button" class="settings-button" id="open-settings" aria-haspopup="dialog">
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="9" cy="6" r="2" fill="#f5f4ed"/><circle cx="15" cy="12" r="2" fill="#f5f4ed"/><circle cx="10" cy="18" r="2" fill="#f5f4ed"/></svg>
+          <span data-ui="settings">Settings</span>
+        </button>
+      </header>
+
+      <dialog id="settings-dialog" class="settings-dialog" aria-labelledby="settings-title">
+        <div class="settings-heading">
+          <h2 id="settings-title" data-ui="settings">Settings</h2>
+          <form method="dialog"><button type="submit" class="quiet-button" id="close-settings" value="close" data-ui="done">Done</button></form>
+        </div>
+        <div class="settings-section">
+          <span class="language-label" id="language-label" data-ui="tutorLanguage">Tutor language</span>
+          <div class="language-picker" role="group" aria-labelledby="language-label">
+            <button type="button" data-language="hi" aria-pressed="true" lang="hi">हिंदी</button>
+            <button type="button" data-language="en" aria-pressed="false">English</button>
+            <button type="button" data-language="hinglish" aria-pressed="false">Hinglish</button>
+            <button type="button" data-language="auto" aria-pressed="false">Auto</button>
+          </div>
+          <label class="recognition-setting"><span data-ui="inputLanguage">Speech input language</span>
+            <select id="recognition-language">
+              <option value="auto" data-ui="follow">Follow tutor / Auto</option>
+              <option value="hi-IN">हिंदी · Hindi</option>
+              <option value="en-IN">English (India)</option>
+            </select>
+          </label>
+          <label class="recognition-setting"><span data-ui="speed">Playback speed</span>
+            <select id="playback-speed">
+              <option value="0.75" data-ui="slow">Slow · 0.75×</option>
+              <option value="0.92" selected data-ui="standard">Standard · 0.92×</option>
+              <option value="1.05" data-ui="quick">Quick · 1.05×</option>
+              <option value="1.2" data-ui="fast">Fast · 1.2×</option>
+            </select>
+          </label>
+          <div class="settings-hands"><button type="button" id="settings-hands" class="quiet-button">Start hands-free tutoring</button></div>
+        </div>
+        <div class="settings-section privacy-controls">
+          <h3 data-ui="data">Learning data</h3>
+          <p data-ui="privacy">Learning history and speech settings stay in this browser. Browser speech services may process audio externally. EduMate Voice saves no recordings or transcripts.</p>
+          <button type="button" id="reset-open" class="quiet-button" data-ui="reset">Reset learning history</button>
+          <div class="reset-confirmation" id="reset-confirmation" hidden>
+            <p data-ui="resetQuery">Clear lesson outcomes, revision recommendations, and the previous lesson on this browser?</p>
+            <div class="action-row">
+              <button type="button" id="reset-cancel" class="quiet-button" data-ui="keep">Keep history</button>
+              <button type="button" id="reset-confirm" class="danger-button" data-ui="clear">Clear history</button>
+            </div>
+          </div>
+          <p id="reset-status" role="status"></p>
+        </div>
+      </dialog>
+
+      <main class="main" id="main-content" tabindex="-1">
+        <noscript><p>Enable JavaScript to use the tutor and learning library.</p></noscript>
+        <section class="screen" id="screen-home" tabindex="-1" aria-labelledby="hero-title">
+          <section class="hero" aria-labelledby="hero-title">
+          <div class="hero-copy">
+            <p class="hero-kicker"><span aria-hidden="true"></span> <span data-ui="homeLevel">SCIENCE &amp; MATHS · CLASSES 9–10</span></p>
+            <h1 id="hero-title">Don't just get answers.<br><em>Get understood.</em></h1>
+            <p class="hero-topic" data-ui="homeIntro">Ask a question aloud. Learn in Hindi, English, or Hinglish, then check what you understood.</p>
+            <button type="button" class="primary-button hero-button" id="start-voice"><span class="mic-icon" aria-hidden="true"></span> <span data-ui="startVoice">Start learning by voice</span></button>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <div class="art-rings"></div>
+            <div class="art-crosshair"></div>
+            <div class="waveform">
+              <i></i><i></i><i></i>
+              <i></i><i></i><i></i>
+              <i></i><i></i><i></i>
+              <i></i><i></i><i></i>
+              <i></i><i></i><i></i>
+              <i></i><i></i>
+            </div>
+          </div>
+          </section>
+          <section class="home-study card" data-ui-label="next" aria-label="Your next steps">
+            <div class="home-study-section">
+              <h2 data-ui="continueLearning">Continue learning</h2>
+              <p id="home-continue-copy">Your previous lesson will appear here once you start.</p>
+              <button type="button" class="text-button" id="home-continue" hidden><span data-ui="continueLesson">Continue lesson</span> <span aria-hidden="true">↗</span></button>
+            </div>
+            <div class="home-study-section">
+              <h2 data-ui="homeRevision">Recommended revision</h2>
+              <p id="home-revision-copy">An understanding check will help the tutor suggest what to revisit.</p>
+              <button type="button" class="text-button" id="home-revision" hidden><span data-ui="startRevision">Start revision</span> <span aria-hidden="true">↗</span></button>
+            </div>
+            <div class="home-study-section home-summary">
+              <p class="home-count" id="home-progress">0 / 15</p>
+              <h2 data-ui="checks">Lesson checks completed</h2>
+              <p id="home-practice"></p>
+              <button type="button" class="text-button" id="home-passport"><span data-ui="openPassport">Open Learning Passport</span> <span aria-hidden="true">↗</span></button>
+            </div>
+          </section>
+          <section class="home-subjects" aria-labelledby="home-subjects-title">
+            <div class="section-heading">
+              <h2 id="home-subjects-title" data-ui="subjects">Find a subject</h2>
+              <button type="button" class="text-button" id="home-explore"><span data-ui="allTopics">All topics</span> <span aria-hidden="true">↗</span></button>
+            </div>
+            <div class="subject-tiles" id="home-subjects"></div>
+          </section>
+        </section>
+
+        <section class="screen" id="screen-tutor" tabindex="-1" aria-labelledby="tutor-title" hidden>
+          <div class="screen-heading tutor-heading">
+            <div><h1 id="tutor-title" data-ui="tutor">Voice Tutor</h1><p data-ui="tutorIntro">Ask, practise, and check your understanding.</p></div>
+            <div class="tutor-signal" aria-hidden="true"><div class="waveform">
+              <i></i><i></i><i></i><i></i>
+              <i></i><i></i><i></i><i></i><i></i>
+            </div></div>
+          </div>
+
+        <div class="study-grid">
+          <section class="card conversation" id="conversation" aria-labelledby="conversation-title" tabindex="-1">
+            <header class="card-header">
+              <div>
+                <h2 id="conversation-title"><span id="current-topic">Newton’s Third Law</span></h2>
+                <p id="tutor-stage">Listen · Ask a question</p>
+              </div>
+              <div class="action-row">
+                <button class="quiet-button" id="replay-current" type="button" disabled>Replay explanation</button>
+                <button class="quiet-button" id="restart" type="button" disabled data-ui="restart">Restart</button>
+              </div>
+            </header>
+            <form class="composer" id="composer">
+              <div class="voice-panel">
+                <button class="mic-button" id="microphone" type="button" disabled>
+                  <span class="mic-icon" aria-hidden="true"></span>
+                  <span id="mic-label">Speak</span>
+                </button>
+                <div class="composer-status">
+                  <span class="status-indicator" aria-hidden="true"></span>
+                  <p id="status" role="status"></p>
+                </div>
+              </div>
+              <div class="hands-controls" role="group" data-ui-label="hands" aria-label="Hands-free tutoring">
+                <button class="quiet-button" id="hands-toggle" type="button" disabled>Start hands-free</button>
+                <button class="quiet-button" id="hands-stop" type="button" hidden>Stop</button>
+                <button class="quiet-button" id="pause-tutor-audio" type="button" hidden>Pause audio</button>
+                <button class="quiet-button" id="stop-tutor-audio" type="button" hidden>Stop audio</button>
+                <span class="hands-status" id="hands-status" role="status"></span>
+              </div>
+              <div class="composer-row">
+                <label class="visually-hidden" for="answer" data-ui="transcriptLabel">Transcript or typed message</label>
+                <input id="answer" name="answer" type="text" maxlength="300" autocomplete="off">
+                <button class="send-button" id="send" type="submit"><span data-ui="send">Send</span> <span aria-hidden="true">↑</span></button>
+              </div>
+              <p class="voice-note" id="voice-note" role="status" hidden></p>
+              <noscript><p class="voice-note">Enable JavaScript to use the tutor.</p></noscript>
+            </form>
+            <div class="transcript" id="transcript" role="log" aria-label="Tutor conversation" tabindex="0"></div>
+            <section class="understanding-check" id="understanding-check" aria-labelledby="check-title" hidden>
+              <h2 id="check-title">Understanding Check</h2>
+              <p id="check-context" hidden></p>
+              <p id="check-question" tabindex="-1" aria-live="polite"></p>
+              <div id="check-actions" class="check-actions"></div>
+              <div id="check-feedback"></div>
+            </section>
+          </section>
+
+          <aside class="study-sidebar" data-ui-label="lesson" aria-label="Lesson status">
+            <section class="card visual-card" id="visual-panel" aria-labelledby="visual-title" hidden>
+              <div class="visual-heading"><h2 id="visual-title"></h2><span data-ui="tryIt">Try it</span></div>
+              <figure>
+                <div id="visual-drawing" class="visual-drawing"></div>
+                <figcaption id="visual-detail"></figcaption>
+              </figure>
+              <div class="visual-controls" id="visual-controls"></div>
+              <p class="visual-summary" id="visual-summary" role="status"></p>
+            </section>
+            <section class="card loop-card" aria-labelledby="loop-title">
+              <h2 id="loop-title" data-ui="loop">Learning loop</h2>
+              <ol class="loop" id="loop">
+                <li><span class="loop-dot" aria-hidden="true"></span><span><strong data-loop-label>Listen</strong><small data-loop-description>Start with your question</small></span></li>
+                <li><span class="loop-dot" aria-hidden="true"></span><span><strong data-loop-label>Teach</strong><small data-loop-description>Explain with an example</small></span></li>
+                <li><span class="loop-dot" aria-hidden="true"></span><span><strong data-loop-label>Test</strong><small data-loop-description>Check what you understood</small></span></li>
+                <li><span class="loop-dot" aria-hidden="true"></span><span><strong data-loop-label>Diagnose</strong><small data-loop-description>Find the idea to revisit</small></span></li>
+                <li><span class="loop-dot" aria-hidden="true"></span><span><strong data-loop-label>Adapt</strong><small data-loop-description>Try a new example</small></span></li>
+                <li><span class="loop-dot" aria-hidden="true"></span><span><strong data-loop-label>Reassess</strong><small data-loop-description>Check again with a new question</small></span></li>
+                <li><span class="loop-dot" aria-hidden="true"></span><span><strong data-loop-label>Complete</strong><small data-loop-description>Finish the understanding check</small></span></li>
+                <li><span class="loop-dot" aria-hidden="true"></span><span><strong data-loop-label>Remember</strong><small data-loop-description>Record evidence in your Passport</small></span></li>
+                <li><span class="loop-dot" aria-hidden="true"></span><span><strong data-loop-label>Recommend</strong><small data-loop-description>Suggest what to practise next</small></span></li>
+              </ol>
+            </section>
+            <section class="card progress-card" aria-labelledby="progress-title">
+              <div class="progress-heading">
+                <h2 id="progress-title" data-ui="progress">Your progress</h2>
+                <span id="progress-count">0 / 15</span>
+              </div>
+              <progress id="progress-meter" data-ui-label="completed" aria-label="Lessons completed" max="15" value="0"></progress>
+              <p id="progress-text">Lessons completed on this browser</p>
+            </section>
+          </aside>
+        </div>
+        </section>
+
+        <section class="screen" id="screen-explore" tabindex="-1" aria-labelledby="explore-title" hidden>
+          <div class="screen-heading"><h1 id="explore-title" data-ui="explore">Explore Topics</h1><p data-ui="exploreIntro">Choose from 15 adaptive lessons for Classes 9 and 10.</p></div>
+          <section class="card library-card" id="topic-library" aria-labelledby="topic-library-title">
+            <h2 id="topic-library-title">Topic library</h2>
+            <p id="topic-library-help">Say a topic name or choose one below.</p>
+            <div id="topic-groups" class="library-grid"></div>
+          </section>
+        </section>
+
+        <section class="screen" id="screen-passport" tabindex="-1" aria-labelledby="passport-title" hidden>
+          <div class="screen-heading passport-heading"><div><h1 id="passport-title" data-ui="passport">Learning Passport</h1>
+            <p data-ui="passportIntro">These results reflect your work on EduMate Voice’s practice checks. Academic mastery requires independent assessment.</p></div>
+            <button type="button" class="primary-button" id="ask-passport"><span class="mic-icon" aria-hidden="true"></span> <span data-ui="askRevise">Ask what to revise</span></button>
+          </div>
+          <div class="passport-metrics" role="group" data-ui-label="results" aria-label="Practice results">
+            <div><p class="metric-value" id="passport-completed">0 / 15</p><h2 data-ui="topicsCompleted">Topics completed</h2><p data-ui="checksPassed">Understanding checks passed</p></div>
+            <div><p class="metric-value" id="passport-first">—</p><h2 data-ui="firstCorrect">First-attempt correct</h2><p id="passport-first-detail">First recorded check per topic</p></div>
+            <div><p class="metric-value" id="passport-reassessed">0</p><h2 data-ui="rechecked">Reassessments passed</h2><p id="passport-reassessed-detail">After an alternative example</p></div>
+          </div>
+          <dl class="card passport-card check-metrics" id="passport-check-metrics"></dl>
+          <div class="passport-grid">
+            <section class="card passport-card" aria-labelledby="subject-progress-title"><h2 id="subject-progress-title" data-ui="subjectProgress">Subject progress</h2><div id="passport-subjects"></div></section>
+            <section class="card passport-card revision-card" aria-labelledby="next-revision-title"><h2 id="next-revision-title" data-ui="nextRevision">Next revision</h2>
+              <p id="passport-revision-copy">Try a lesson check to get a revision recommendation.</p>
+              <button type="button" class="text-button" id="passport-revision" hidden><span data-ui="startRevision">Start revision</span> <span aria-hidden="true">↗</span></button>
+            </section>
+            <section class="card passport-card" aria-labelledby="misconceptions-title"><h2 id="misconceptions-title" data-ui="memory">Misconception memory</h2>
+              <p id="passport-misconception-count"></p>
+              <div id="passport-mistakes"></div>
+            </section>
+            <section class="card passport-card" aria-labelledby="concepts-title"><h2 id="concepts-title" data-ui="concepts">Concepts to revisit</h2><div id="passport-concepts"></div></section>
+            <section class="card passport-card" aria-labelledby="topic-progress-title"><h2 id="topic-progress-title" data-ui="topicProgress">Topic practice</h2><div id="passport-topics"></div></section>
+            <section class="card passport-card passport-activity" aria-labelledby="activity-title"><h2 id="activity-title" data-ui="recent">Recent learning activity</h2><div id="passport-activity"></div></section>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <span>EduMate Voice · <code id="release-build">__EDUMATE_BUILD__</code></span>
+        <span data-ui="footer">Voice uses your browser’s speech services. The waveform shows tutor activity.</span>
+      </footer>
+    </div>
+  </body>
+</html>

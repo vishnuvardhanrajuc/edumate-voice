@@ -1,0 +1,315 @@
+# newtons-first-law
+pass | It carries on straight as before. A sideways resultant would bend its path.
+pass | उसकी चाल और दिशा वैसी ही रहेंगी। एक तरफ से धक्का मिले तो दिशा बदलेगी।
+pass | Ball jaisi ja rahi thi waisi jayegi; ek taraf ka push usko mod dega.
+pass | It rolls on at an unchanging velocity unless an extra push upsets the balance.
+pass | It would never slow down in those conditions. A resultant force could slow it.
+partial | It just carries on.
+partial | A push from the side.
+partial | Zero total force is compatible with a moving ball.
+wrong | It travels at the same speed but curves round by itself. An unbalanced force can change motion.
+wrong | The ball has to stop, because movement needs a steady push.
+wrong | It keeps rolling. It takes another perfectly balanced set of forces to change that.
+wrong | It rolls faster every second even though the forces cancel.
+conflict | It keeps its velocity; it also immediately comes to a stop. An outside push changes motion.
+conflict | It maintains its speed in a straight line, and I also think it speeds up without a push.
+partial>pass | It rolls straight on without speeding up. | A resultant that isn't zero.
+clarify>wrong | I can't picture it. | It stops.
+clarify | The speed is sort of there I guess?
+help | Could you put that question another way?
+scope | Can you explain plate tectonics?
+partial | कांस्टन्ट वेलौसिटी
+# newtons-second-law
+pass | You get fifty percent of the old acceleration because the mass is in the denominator of F over m.
+pass | त्वरण पहले का आधा होगा क्योंकि द्रव्यमान से कुल बल को भाग देते हैं।
+pass | Naya acceleration purane ka 1/2 hai, net force ko mass se divide karte hain.
+pass | It picks up speed at half the old rate: divide the push by twice the mass.
+pass | Half as large; a=F/m.
+partial | Goes down.
+partial | It would be half.
+partial | Use the ratio of the resultant force to the mass.
+wrong | The acceleration doubles because there is twice the mass under the same push.
+wrong | It halves because acceleration is the product of force and mass.
+wrong | The mass goes into the top and the push goes underneath. Acceleration gets smaller.
+wrong | It won't accelerate. A doubled mass cancels the force.
+conflict | Half the acceleration, or actually twice the acceleration with the same force. I can't pick between those.
+conflict | Acceleration is half as big and double the original. Force over mass.
+partial>pass | You get half the old rate. | Net force on top, mass at the bottom.
+partial>wrong | Half. | Divide the mass by the force.
+clarify | The big one?
+help | Which quantity are we changing here?
+scope | Could you explain compound interest?
+partial | एक्सेलरेशन हाफ हो जाएगा
+# newtons-third-law
+pass | A push to the left is paired with an equally strong push to the right.
+pass | परिमाण एक जैसा है। एक बल बाईं ओर और दूसरा दाईं ओर है।
+pass | Pushes ki strength identical hai, par ek left ko aur doosra right ko.
+pass | Neither gets a bigger push. The arrows face away from each other.
+pass | Same-sized pushes pointing in reverse senses.
+partial | Neither is stronger.
+partial | One push points left, the other points right.
+partial | They act on separate people.
+wrong | The heavy one applies three times as much force. The lighter one pushes back.
+wrong | Both forces have equal magnitude and act on the same skater in opposite directions.
+wrong | The pushes are the same size and both point toward the door together.
+wrong | No force acts on either person because the arrows cancel.
+conflict | The forces are equal and opposite, but the first person's push is greater.
+conflict | Both point right, and the two directions are opposite.
+partial>pass | Exactly the same strength. | One points to the left and the other to the right.
+partial>wrong | The directions face away from each other. | The heavier person exerts more force.
+clarify | One is like that one.
+help | Could you say what you mean by size of a force?
+scope | Tell me about tides.
+pass | दे पुश विद सेम मैग्निट्यूड इन अपॉजिट डायरेक्शन
+# gravitation
+pass | They both pick up speed by the same amount each second, toward the ground.
+pass | जमीन की ओर। दोनों की चाल हर सेकंड बराबर मात्रा से बढ़ती है।
+pass | Dono neeche jaate hain aur unka velocity change per second ek jaisa hai.
+pass | Vertically toward the ground and no difference in how quickly they speed up.
+pass | They hit together since both start together and accelerate toward the ground.
+partial | Toward the floor.
+partial | Both have the same g.
+partial | They arrive together.
+wrong | The denser ball reaches the floor earlier because it gets a bigger acceleration.
+wrong | Equal acceleration, both straight upward.
+wrong | They're drawn downward and equal, but gravity accelerates the lighter ball less.
+wrong | Neither gains speed since there is no air.
+conflict | Both accelerate downward, and at the same rate, but the heavier one picks up speed faster.
+conflict | They accelerate equally, both downward and upward.
+partial>pass | Straight down. | Neither builds speed faster than the other.
+partial>wrong | Toward the ground. | The lighter ball accelerates more.
+clarify | The rate, I don't quite follow.
+help | Are we ignoring the air in this question?
+scope | What are tectonic plates?
+pass | बोथ फॉल डाउन, आइडेंटिकल एक्सेलरेशन
+# ohms-law
+pass | You'll get two times as many amps if the number of ohms doesn't change.
+pass | धारा पहले से दो गुनी हो जाएगी। प्रतिरोध में कोई बदलाव नहीं होना चाहिए।
+pass | Current 2x hoga jab tak resistor ke ohms fixed hain.
+pass | Amperage goes up by a factor of two at a given resistance.
+pass | I becomes twice its old value provided R is held fixed.
+partial | It rises.
+partial | Twice the amperage.
+partial | Keep the resistance unchanged.
+wrong | Twice the current and twice the resistance.
+wrong | The current is halved while the resistor stays unchanged.
+wrong | Current doubles because resistance drops to half.
+wrong | It needs to stay at the old current; both voltage and resistance double.
+conflict | The current doubles at constant resistance, but the current also stays unchanged.
+conflict | Current is doubled, resistance is unchanged and its resistance also doubles.
+partial>pass | Two times. | Keep the resistor at the same resistance.
+partial>wrong | Current becomes twice as large. | The resistance has to go up.
+clarify | Something gets bigger but I can't remember.
+help | What do you mean by the quantity here?
+scope | Can you explain the stock exchange?
+pass | करंट डबल रेजिस्टन्स फिक्स
+# acids-bases-ph
+pass | Sour from being an acid. Four is on the low side of neutral.
+pass | यह अम्ल वाला नमूना है क्योंकि 4 उदासीन मान सात से नीचे है।
+pass | Acid hai, pH seven ke niche hai.
+pass | Four is three pH units short of neutral, so it's an acid.
+pass | It belongs on the acidic end, closer to zero than the neutral reading of seven.
+partial | It's an acid.
+partial | Four is less than seven.
+partial | It's on the acid side, I forget the number for neutral.
+wrong | It is basic although it has a pH below seven.
+wrong | It is an acid because its pH is higher than seven.
+wrong | It's neutral because curd is a food.
+wrong | It's not an acid. The pH is below seven.
+conflict | It's acidic and also basic, with a pH less than seven.
+conflict | It is acidic. Four is below seven and above seven.
+partial>pass | It's acidic. | Four is three less than neutral.
+partial>wrong | It's acidic. | Four is above neutral.
+clarify | Mild?
+help | Do you want the number or what it means?
+scope | What is a solar eclipse?
+pass | एसिडिक पी एच सेवेन से नीचे
+# chemical-reactions
+pass | Fizz means a gas is being generated. The stuff you end up with has a different chemical identity.
+pass | बुलबुले बताते हैं कि गैस बनी और पहले से अलग पदार्थ बने।
+pass | Gas ban rahi hai aur ingredients se alag products tayyar hote hain.
+pass | Carbon dioxide comes out, showing the mixture is producing material it didn't start with.
+pass | The fizz is a gas escaping. A reaction must form something chemically different.
+partial | You can see bubbling.
+partial | Carbon dioxide is released.
+partial | The materials change into different substances.
+wrong | The bubbles are just trapped air, the mixture produces nothing new.
+wrong | A new substance forms, but the fizz is dissolved air escaping unchanged and no gas is being produced.
+wrong | Gas is produced but a chemical reaction can leave all the substances identical.
+wrong | The bubbles come from water boiling, there isn't a reaction.
+conflict | It makes a new substance and gas, but there are no new substances.
+conflict | Gas forms, but no gas forms. A different product appears.
+partial>pass | Gas is released. | Something with a different chemical identity forms.
+partial>wrong | There is a gas. | A chemical reaction never creates a new substance.
+clarify | It looks like soda.
+help | Could you tell me what observation you’re asking for?
+scope | Can you teach me chess openings?
+pass | गैस बबल बनता है और नया सब्स्टेन्स
+# atomic-structure
+pass | It needs eight negative charges to balance the positive ones. The proton total tells the element.
+pass | आठ इलेक्ट्रॉन होंगे और तत्व का नाम उसके प्रोटॉनों की गिनती पर निर्भर है।
+pass | 8 electrons honge; element protons kitne hain usse tay hota hai.
+pass | As many electrons as protons, and the number of positive charges in the nucleus gives the identity.
+pass | It's oxygen because it has eight protons. With no charge there are eight electrons too.
+partial | Same as the positive particles.
+partial | Eight.
+partial | Look at the atomic number.
+wrong | Nine electrons and the element is determined by how many protons it has.
+wrong | Eight electrons, but changing the neutrons changes what element it is.
+wrong | There are minus eight electrons, and proton count identifies it.
+wrong | Eight neutrons and eight protons. A neutral atom has no electrons.
+conflict | Eight electrons, actually there are ten electrons, and protons determine the element.
+conflict | It has eight electrons. Proton count fixes the element, but I think neutron count also fixes its identity.
+partial>pass | Eight. | How many positively charged particles are in the nucleus.
+partial>wrong | Eight electrons. | Just the neutron count determines the element.
+clarify | Oxygen? Maybe the number?
+help | When you say neutral, do you mean the atom has no charge?
+scope | What causes lightning?
+pass | एट इलेक्ट्रान्स प्रोटान काउंट डिटरमिन्स एलिमेंट
+# photosynthesis
+pass | It turns water from the soil and CO₂ from the air into a simple sugar.
+pass | जड़ों से पानी और हवा से कार्बन डाइऑक्साइड लेकर पत्ती शर्करा तैयार करती है।
+pass | Paani and CO2 se leaf apni cheeni banati hai.
+pass | H₂O plus the gas we breathe out get turned into glucose.
+pass | Leaves build carbohydrate such as glucose using carbon dioxide and water.
+partial | H₂O.
+partial | Carbon dioxide from the air.
+partial | It produces a simple sugar.
+wrong | Water and glucose go in, carbon dioxide is the food it produces.
+wrong | The two raw materials are oxygen and water. The thing it makes is glucose.
+wrong | Carbon dioxide and water make oxygen, which is the food.
+wrong | The leaf gets all its food ready-made from the roots and soil.
+conflict | Water and carbon dioxide make sugar, but the leaf doesn't use any water.
+conflict | The plant uses carbon dioxide but doesn't take in carbon dioxide. It uses water and makes sugar.
+partial>partial>pass | Water from the roots. | The carbon dioxide in air. | A sugar.
+partial>wrong | Water from the roots. | Oxygen is the raw gas that is taken in to make sugar.
+clarify | The green stuff maybe?
+help | Are you asking for the ingredients or what supplies the energy?
+scope | Explain how a solar panel makes electricity.
+pass | कार्बन डायॉक्साइड और पानी से गलूकोस
+# human-respiration
+pass | Oxygen lets the cell get usable energy from glucose, the sugar in the blood.
+pass | कोशिका ऑक्सीजन के साथ ग्लूकोज़ तोड़कर काम की ऊर्जा निकालती है।
+pass | Cell oxygen lekar glucose todta hai aur kaam ki energy milti hai.
+pass | Cells extract energy from blood sugar using the oxygen delivered by the blood.
+pass | They combine oxygen with glucose and make ATP available to do work.
+partial | The cells use oxygen.
+partial | Blood sugar is the fuel.
+partial | ATP for cell work.
+wrong | Carbon dioxide and glucose are the materials used to get energy.
+wrong | Oxygen and glucose come out while cells use up energy.
+wrong | Oxygen and protein, and the cells release energy.
+wrong | Respiration is just air moving in and out of the lungs.
+conflict | Cells use oxygen and glucose to release energy, but they don't use oxygen.
+conflict | Oxygen and glucose make ATP, but the cell gets no energy from it.
+partial>partial>pass | Oxygen. | Glucose. | A usable supply of energy for the cell.
+partial>wrong | Oxygen. | Oxygen is a waste gas made by the muscles.
+clarify | Is it probably whatever's in food?
+help | Do you mean what happens inside a muscle cell?
+scope | What is plate tectonics?
+pass | आक्सीजन से ग्लूकोस तोड़ कर ए टी पी
+# cell-structure
+pass | The nucleus keeps the instructions in genes. The outer barrier chooses which materials can cross.
+pass | केंद्रक में वंशानुगत निर्देश हैं। झिल्ली तय करती है कौन से पदार्थ अंदर या बाहर जा सकते हैं।
+pass | Nucleus mein genes hain aur outer layer kuch chemicals ko andar bahar jaane deti hai.
+pass | Chromosomes are in the nucleus. The membrane works as a gate for what comes in and what goes out.
+pass | It keeps the genetic blueprint. The cell surface lets some molecules pass and holds others back.
+partial | It has our DNA.
+partial | The membrane keeps out certain substances.
+partial | The nucleus contains chromosomes.
+wrong | There's DNA, but the membrane freely lets every substance enter.
+wrong | The nucleus stores all the water. The membrane decides what may pass.
+wrong | The nucleus is empty. DNA is only outside it, and the membrane filters materials.
+wrong | The membrane seals the cell so nothing can cross it. The nucleus has DNA.
+conflict | The nucleus holds DNA and has no DNA in it. The membrane controls entry.
+conflict | The membrane is selective and lets absolutely everything in. The nucleus holds genes.
+partial>pass | It has chromosomes. | It spends effort keeping some substances out and letting others in.
+partial>wrong | DNA. | The membrane lets anything through unfiltered.
+clarify | Is that the part in the middle?
+help | Which layer are we talking about?
+scope | Can you teach me ocean currents?
+pass | डी एन ए अंदर, मेंब्रेन फिल्टर करता है
+# heredity
+pass | The plant grows tall. A seed can get the t copy even though it didn't show up in this plant.
+pass | पौधा ऊँचा होगा और छोटा टी अगली पीढ़ी में जा सकता है।
+pass | Plant lamba dikhega aur bacche ko chhota t mil sakta hai.
+pass | A single capital T makes it tall, with a chance of passing lowercase t to its offspring.
+pass | Yes, it can transmit the hidden variant to a seed. The parent looks tall.
+partial | It's tall.
+partial | It can give the recessive version to a seed.
+partial | Yes.
+wrong | It's short, but it can still pass on the recessive allele.
+wrong | Tall, because the little t is wiped out when a T is present.
+wrong | Tt is medium height and blends the two alleles.
+wrong | It's tall. Only the capital T can ever be inherited from it.
+conflict | It is tall but is also short as a Tt plant. It can pass t.
+conflict | It looks tall and can pass on the recessive allele, but the recessive allele is never inherited from it.
+partial>pass | Tall. | Yes, the seed can get its lowercase t.
+partial>wrong | Tall. | No.
+clarify | The letters mix I think?
+help | Are you asking what the plant looks like or what it can pass on?
+scope | Can you explain how the seasons work?
+pass | टॉल है और छोटा टी ऑफस्प्रिंग को मिल सकता है
+# linear-equations
+pass | Take 3 away on the left and on the right. You are left with x equal to 5.
+pass | दोनों ओर से तीन कम करेंगे, इसलिए एक्स पाँच मिलेगा।
+pass | Dono taraf se 3 hata do, x ki value 5 bachegi.
+pass | x + 3 − 3 = 8 − 3, so x = 5.
+pass | Move the three to the other side as a minus: x = 8 - 3 = 5.
+partial | Five.
+partial | I'd take three off each side.
+partial | It is 5, because five plus three gives eight.
+wrong | x is 11. I added three to both sides to cancel the plus.
+wrong | x equals 5. I only take three off the left side.
+wrong | x equals 5. Divide both sides by three.
+wrong | x = 3. Subtract the same three on both sides.
+conflict | x = 5 and x = 4. I subtract three from both sides.
+conflict | x = 5. Take away three on both sides and add three on both sides to remove it.
+partial>pass | 5. | Take 3 off the two sides.
+partial>wrong | Five. | Remove 2 from both sides.
+clarify | It goes over there?
+help | Can you read the equation out again?
+scope | Can you explain compound interest?
+pass | एक्स फाइव दोनों तरफ थ्री घटाओ
+# quadratic-equations
+pass | Either bracket may be zero: the first works at two, the other at three.
+pass | पहला कोष्ठक २ पर और दूसरा ३ पर शून्य है।
+pass | Ek answer do aur doosra teen hai.
+pass | The solution set is {3, 2}.
+pass | This works at x equal to two or at x equal to three.
+partial | x could be three.
+partial | Only one I can see right now is two.
+partial | x = 2.
+wrong | −2 and −3 are the roots.
+wrong | Both roots are zero because the product is zero.
+wrong | The roots are 2 and 3 and 10.
+wrong | Two is a root. Three cannot be a root because the first bracket is not zero there.
+conflict | Three is a root, but I also think three fails. Two is a root.
+conflict | The answers are two and three, but neither is a solution to this equation.
+partial>pass | 3. | The other one is 2.
+partial>wrong | 2. | The second answer is minus three.
+clarify | I can't tell what's in the second one.
+help | What do you mean by a bracket being zero?
+scope | How does calculus work?
+pass | एक्स इक्वल टु टू और एक्स इक्वल टु थ्री
+# pythagorean-theorem
+pass | Nine plus sixteen is twenty-five, so the square root gives five metres.
+pass | तीन और चार के वर्गों का योग २५ है। वर्गमूल करने पर पाँच मीटर मिलता है।
+pass | 3 ka square plus 4 ka square is 25, phir root lo toh 5 m.
+pass | The side opposite the right angle is √(3²+4²) = 5 m.
+pass | It is five metres long. Multiply each leg by itself and total those products.
+partial | It is 5 metres.
+partial | Square each shorter side, then total them.
+partial | 9 and 16 are the numbers to add.
+wrong | Seven metres, because 3 + 4 = 7.
+wrong | It's 5 metres; add the two legs without squaring.
+wrong | Five metres because 3² + 4² = 26.
+wrong | It is 5 metres because the sum of the legs squared is 25, so (3 + 4)² = 25.
+conflict | Hypotenuse is 5 metres and it is 7 metres; take the sum of the squared legs.
+conflict | Add the squares, but also just add the lengths without squaring. It's 5 m.
+partial>pass | Five metres. | Add the squares of three and four.
+partial>wrong | Five metres. | Just combine the lengths directly.
+clarify | The long one I think?
+help | Which side are you calling the hypotenuse?
+scope | Can you teach me averages?
+pass | फाइव मीटर दोनों साइड के स्क्वेयर जोड़ो

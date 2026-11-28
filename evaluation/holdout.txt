@@ -1,0 +1,105 @@
+# newtons-first-law
+pass | The ball covers the same distance in each second without turning. A net sideways push would change its course.
+pass | जब तक एक दिशा में बचा हुआ बल नहीं लगता, गेंद बराबर समय में बराबर दूरी सीधी तय करेगी।
+partial>pass | It moves on straight without slowing. | A horizontal push with nothing balancing it.
+wrong | It travels straight at constant speed; a set of forces that exactly cancel can turn it.
+conflict | It keeps rolling with its velocity unchanged but also slows all by itself. A net force can change velocity.
+help | Are you asking if it keeps moving or how it changes direction?
+# newtons-second-law
+pass | Doubling the denominator in acceleration = net force/mass cuts acceleration to one-half.
+pass | Thrust utna hi hai. Mass do guna hone se speed badhne ki rate aadhi hai kyunki a equals net force over mass.
+partial>pass | Half the original acceleration. | That is because the net push is divided by the larger mass.
+wrong | Double the acceleration. Greater mass, greater rate of changing speed at the same force.
+conflict | Acceleration is half as much and is also unchanged. Divide force by mass.
+help | Can you say which thing stays constant?
+# newtons-third-law
+pass | The strength matches. One points east and the other west.
+pass | दोनों धक्के एक जितने जोरदार हैं और एक आगे तो दूसरा पीछे की ओर है।
+partial>pass | They're equally strong. | One force goes toward the left and one toward the right.
+wrong | One force is five newtons and the other nine newtons; they are directed oppositely.
+conflict | The pushes point in opposite directions but they point the same way. Equal strengths.
+help | Do you want me to compare what they feel or how fast they go?
+# gravitation
+pass | They have identical downward accelerations. Neither increases speed more quickly.
+pass | Dono zameen ki taraf girenge. Har second unki speed utni hi badegi.
+partial>pass | Vertically down. | They gain the same speed in the same time.
+wrong | Both accelerate toward Earth's centre. The bigger one builds speed at twice the rate.
+conflict | Both go downward at equal acceleration, but the larger ball also gains speed twice as fast.
+scope | Explain the effect of inflation on savings.
+# ohms-law
+pass | At constant R, I goes from its original value to twice that value.
+pass | Volts ke proportional amps hain, so amps are multiplied by two when ohms stay fixed.
+partial>pass | It doubles. | Leave R constant.
+wrong | The amperage gets multiplied by two, and the resistance falls as the current rises.
+conflict | I stays constant and I becomes twice as large. Resistance is fixed.
+help | Does the question mean resistance or temperature?
+# acids-bases-ph
+pass | An acid, since its reading is three units smaller than neutral's seven.
+pass | pH 4 means aml, kyunki neutral se chhoti reading hai.
+partial>pass | It's on the acid side. | Four is smaller than neutral's seven.
+wrong | Basic, because any number smaller than the neutral pH is basic.
+conflict | The sample counts as neutral as well as acidic. Its reading is below 7.
+scope | How does the Moon make tides?
+# chemical-reactions
+pass | Bubbles suggest a gas evolved, and the reaction makes products of a different composition.
+pass | Fizz bubbles mein carbon dioxide aa rahi hai. Shuru ke padarth se alag cheez bani.
+partial>pass | The fizz contains carbon dioxide. | The mixture turns into chemically different substances.
+wrong | A new substance forms but the bubbles are just water vapor from boiling; the fizz isn't evidence of a gas being produced.
+conflict | Gas forms and different substances are made, but the ingredients remain chemically identical.
+help | Should I describe what I see or identify the gas?
+# atomic-structure
+pass | Each proton is balanced by one electron, which gives eight electrons here. The nuclear charge sets the element.
+pass | एट इलेक्ट्रॉन होंगे। प्रोटॉनों की कुल संख्या से तत्व तय होता है।
+partial>pass | 8. | Count the positive particles in the nucleus.
+wrong | The element is set by the protons, but a neutral atom has 18 electrons.
+conflict | Eight electrons and also no electrons. Proton number stays the identifier.
+help | Do you mean what makes it oxygen instead of what makes it neutral?
+# photosynthesis
+pass | The ingredients are the air's CO2 and water carried up the stem. The leaf synthesizes sugars.
+pass | Paani aur carbon dioxide se carbohydrate, jaise glucose, tayyar hota hai.
+partial>partial>pass | CO₂. | The roots supply water. | Glucose is the food.
+wrong | The inputs are CO2 and sugar; the plant outputs water as its food.
+conflict | Leaves make sugar from water and CO2, but I also think sugar isn't produced.
+help | Do I have to name the green pigment as well?
+# human-respiration
+pass | The sugar glucose is oxidized with oxygen. The cell captures usable energy as ATP.
+pass | कोशिका ग्लूकोज और ऑक्सीजन से अपने काम के लिए ऊर्जा हासिल करती है।
+partial>partial>pass | Glucose. | O2 from the blood. | It gives the cell energy to work.
+wrong | Oxygen and glucose are both byproducts, and cells spend all their energy on them.
+conflict | It makes ATP using glucose and oxygen, and the cells don't need any oxygen.
+help | Are you asking about breathing or what happens after that?
+# cell-structure
+pass | Genes come in chromosomes in the nucleus, while the membrane limits which particles can enter and leave.
+pass | Nucleus DNA sambhalta hai aur membrane har cheez ko pass nahi hone deti, chun ke andar bahar bhejti hai.
+partial>pass | The instructions are in DNA. | The outside boundary controls the traffic in and out.
+wrong | The nucleus contains DNA, but the membrane is impermeable to absolutely everything.
+conflict | DNA stays in the nucleus, and the nucleus has no genetic material. The membrane allows selected things across.
+scope | Explain why the night sky is dark.
+# heredity
+pass | A capital T masks t, making the parent tall. A pollen grain or egg from the parent can still carry t.
+pass | यह लंबे कद का होगा, फिर भी इसकी संतान को छोटा t मिल सकता है।
+partial>pass | The plant is tall. | A seed may inherit the t it got from that parent.
+wrong | It appears short despite having one capital T. It can pass t to offspring.
+conflict | A Tt plant is tall and it's short, and its offspring can inherit t.
+help | Does passing it on mean the next plant definitely shows it?
+# linear-equations
+pass | Knock three off either side of the equals sign and the x that's left is five.
+pass | 8 minus 3 se x 5, dono sides ko 3 se kam kar diya.
+partial>pass | x equals five. | Take away the three on the left and the same three on the right.
+wrong | 5, because I add three on the left and subtract three on the right.
+conflict | x can equal five and it can equal eleven. Subtracting three on the two sides gives five.
+help | Can you repeat what was added to x?
+# quadratic-equations
+pass | The answers are 3 or 2; they each make a different bracket zero.
+pass | 3 aur 2 dono values chalegi, ek ek bracket ko zero banate hain.
+partial>pass | x can be two. | And the other possible value is three.
+wrong | x is three or two or negative two.
+conflict | The solutions are 2 and 3, but I think neither 2 nor 3 works.
+help | Is it enough if a single bracket is zero?
+# pythagorean-theorem
+pass | It's 5 m because 3 times itself and 4 times itself add up to 25.
+pass | Dono legs ke squares ka total 25, root is 5 metres.
+partial>pass | Five metres. | Each short side times itself, then add those two numbers.
+wrong | Five metres, because 3 + 4 equals the square of five.
+conflict | The diagonal is seven metres and five metres. The squares of the two legs should be added.
+help | Can you say which lengths are the shorter ones again?

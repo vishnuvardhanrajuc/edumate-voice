@@ -1,0 +1,8 @@
+**
+!package.json
+!server.js
+!public/
+!public/index.html
+!public/styles.css
+!public/js/
+!public/js/*.js
